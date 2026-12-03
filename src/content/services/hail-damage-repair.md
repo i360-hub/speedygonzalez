@@ -75,6 +75,12 @@ Metal is the long game. It dents, but it rarely leaks, and it lasts 40 to 70 yea
 
 For shingle options, see [shingle roofing](/services/shingle-roofing). If wind came with the hail, [storm damage repair](/services/storm-damage-repair) covers that too.
 
+## Who does hail damage roof repair in Arkansas?
+
+We do, across central Arkansas, from our office at 207 Albert Pike Rd in Hot Springs. Our crews inspect for free, photograph every bruise, and meet your adjuster on the roof. We work in Hot Springs, Hot Springs Village, Benton, Bryant, Malvern, and the towns around them.
+
+See every town on our [service areas](/service-areas) page.
+
 ## What should I look for in a hail damage roofer?
 
 Pick a hail damage roofer with an Arkansas license, a real address in town, and reviews from people near you. After a big storm, crews from out of state often come through. When a hail roof has a problem a year later, you want a roofer who is still here to fix it.

@@ -1,8 +1,9 @@
 ---
-title: "Roof Leaking Right Now? What to Do in the First Hour"
-metaTitle: Roof Leaking? What to Do in the First Hour | Speedy
+title: "What to Do If Your Roof Is Leaking: The First Hour"
+metaTitle: What to Do If Your Roof Is Leaking | Speedy
 description: Roof leaking right now? Catch the water, stay off the roof, take photos, and call a roofer to cover it. Hot Springs crews answer 24/7 at 501-359-5550.
 pubDate: 2026-10-13
+updatedDate: 2026-12-02
 author: Speedy Gonzalez Roofing
 heroImage: /images/storm-damage
 heroAlt: "A brick home with large patches of shingles torn off and bare decking showing after a storm."
@@ -18,7 +19,7 @@ faqs:
     a: It may, if a storm caused the damage. The Arkansas Insurance Department tells homeowners to cover leaking roofs, take photos or video, keep receipts for temporary repairs, and hold off on permanent repairs until the insurer has inspected and agreed with you on the cost. Your adjuster decides what is covered.
 ---
 
-## What should you do first when the roof is leaking?
+## What should I do if my roof is leaking?
 
 Catch the water, protect what is under it, and stay off the roof. Then take photos and call a roofer who can cover the roof. Those four steps limit the damage inside your house, and they give your insurance company what it needs later.
 
@@ -71,6 +72,28 @@ We photograph the damage, and we can meet your adjuster on the roof. See how [ro
 The leak gets traced and repaired. Water rarely comes in where the stain shows, so we follow it back to the real opening. Then you get a written price before any repair starts.
 
 Some leaks are a small fix. That is a [roof leak repair](/services/roof-leak-repair). A roof that took a real hit needs [storm damage repair](/services/storm-damage-repair). If you have a metal roof, our guide on [how to find a leak in a metal roof](/blog/find-leak-metal-roof) shows where to look.
+
+## When should I call a roofer about a roof leak?
+
+Call as soon as you see water coming in, a new stain on the ceiling, or storm damage you can spot from the ground. Do not wait for it to get worse. Water rarely comes in where the stain shows, so a small spot can mean a bigger path above it.
+
+Call before you try a repair yourself, too. The Asphalt Roofing Manufacturers Association says only roofing pros should climb onto a roof.
+
+## How can I prevent roof leaks?
+
+Keep water moving off the roof, and catch small problems early. The Asphalt Roofing Manufacturers Association says to look over your roof each spring from the ground or an upstairs window, and to hire a pro if you cannot see it safely.
+
+These steps cover most of it:
+
+| What to do | Why it helps |
+| --- | --- |
+| Clean the gutters at least twice a year | Clogged gutters spill water into the fascia and the foundation |
+| Trim branches away from the roof | Limbs scrape shingles and drop wet leaves |
+| Check the attic for water stains | Stains show a leak before the ceiling does |
+| Have a roofer look at the flashing | Flashing is where most leaks start |
+| Get an inspection after hail or high wind | Storm damage often cannot be seen from the ground |
+
+Under heavy trees, clean the gutters more often. See [gutter cleaning](/services/gutter-cleaning) and our free [roof inspection](/services/roof-inspection).
 
 ## Who do you call in Hot Springs?
 

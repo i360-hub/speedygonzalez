@@ -44,6 +44,24 @@ Yes, every week. The Village is one of the biggest gated communities in the coun
 
 We know the drill at the gates. We know the roads wind. Our crews plan for it.
 
+## Who is the best roofing contractor in Hot Springs Village?
+
+Pick a roofer with an Arkansas license, reviews you can check, and a real office close by. Speedy Gonzalez Roofing holds Arkansas roofing license RR0540931024 and is BBB A+ Rated. We have over 500 projects done, and our office is about 30 minutes from the gates.
+
+We also know the POA permit step, which saves you time before any work starts. Our own crews do the work. Read what [our customers say](/reviews).
+
+## How do I find an honest, reliable roofer in Hot Springs Village?
+
+Check three things before anyone gets on your roof: an Arkansas roofing license, reviews from your neighbors, and a written price. An honest roofer also tells you when your roof is fine. We inspect for free and show you photos of everything we find.
+
+That helps if you spend part of the year away. You can see your roof without standing on it.
+
+## Who does roof repair and replacement in Hot Springs Village?
+
+We do both. Our crews fix leaks, storm damage, and worn spots, and we replace whole roofs in shingle or metal. Every job starts with a free inspection and a written price. A replacement needs a POA permit, and we help you get the paperwork ready.
+
+See [roof repair](/services/roof-repair) and [roof replacement](/services/roof-replacement) for how each job works.
+
 ## Do I need POA approval to replace my roof?
 
 Yes. The POA's residential rules require [a permit for roofing on existing homes](/blog/hot-springs-village-roof-replacement-rules), and its Architectural Control Committee reviews each one. The rules call for earth-tone colors. If you change the color or the material, expect more questions.

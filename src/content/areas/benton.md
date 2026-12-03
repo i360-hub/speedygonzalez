@@ -81,6 +81,12 @@ Yes. We hold Arkansas Roofing License RR0540931024 and Home Improvement License 
 
 Free inspections. Free estimates.
 
+## Who are the best roofers in Benton and Bryant?
+
+Look for an Arkansas license, reviews you can read, and a written price before work starts. Speedy Gonzalez Roofing holds Arkansas roofing license RR0540931024, is BBB A+ Rated, and has over 500 projects done. We work in Benton and next door in Bryant from our Hot Springs office.
+
+Our own crews do the work. Read what [our customers say](/reviews).
+
 ## Where else do you work near Benton?
 
 Right next door in [Bryant](/service-areas/bryant), and back down I-30 in [Malvern](/service-areas/malvern) and [Hot Springs](/service-areas/hot-springs).

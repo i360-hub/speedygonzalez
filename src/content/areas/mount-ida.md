@@ -64,6 +64,12 @@ A [metal roof](/services/metal-roofing) shrugs that off and lasts 40 to 70 years
 
 We also install [shingle roofs](/services/shingle-roofing) when that is the better fit for your house and budget.
 
+## Do you install metal roofing in Montgomery County?
+
+Yes. We install metal roofs on homes and cabins across Montgomery County, from Mount Ida out to Lake Ouachita. We drive out to you, measure for free, and put the price in writing. Our own crews do the install, start to finish.
+
+See our [metal roofing](/services/metal-roofing) page for the kinds of metal roofs we put on.
+
 ## Do you roof cabins around Lake Ouachita?
 
 Yes. Lake Ouachita has cabins and weekend places, and many owners live somewhere else. That makes photos matter.
