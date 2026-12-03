@@ -3,6 +3,7 @@ title: "Does a New Roof Lower Your Home Insurance in Arkansas?"
 metaTitle: Does a New Roof Lower Insurance in Arkansas? | Speedy
 description: A new roof can lower your premium. Arkansas law requires a discount only for FORTIFIED-certified homes, and only when the numbers justify it.
 pubDate: 2026-10-27
+updatedDate: 2026-12-02
 author: Speedy Gonzalez Roofing
 heroImage: /images/shingle-roofing
 heroAlt: "A large new home wrapped in house wrap with a freshly installed dark shingle roof and a roofer on the ridge."
@@ -51,7 +52,7 @@ Two things about it matter before you sign with any roofer.
 
 That means you cannot decide on it after a new roof is on. If you want the designation, say so before the job starts, and check the program's directory before you sign with any roofer, including us. A designation lasts five years and then needs a new inspection.
 
-## Do impact-resistant shingles get a discount?
+## Do Class 4 shingles get an insurance discount in Arkansas?
 
 Sometimes, but not by law. We found no Arkansas statute that requires a discount for Class 4 shingles. The state rule is tied to a FORTIFIED certificate, not to a shingle rating. Some insurers may offer their own roofing discount.
 

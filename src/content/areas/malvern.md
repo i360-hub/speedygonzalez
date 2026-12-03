@@ -83,6 +83,12 @@ Read [hail damage repair](/services/hail-damage-repair) and [storm damage repair
 
 Yes. Arkansas Roofing License RR0540931024 and Home Improvement License 0378510824. Over 20 years in business, 500 plus projects, 20 trained people, and a 4.9 rating.
 
+## Do you install gutters and vinyl siding in Malvern?
+
+Yes. We install gutters and vinyl siding on homes across Malvern and Hot Spring County, not just roofs. If you are getting a new roof, we can put up the gutters at the same time, while the crew is already there. Inspections and estimates are free.
+
+See our [gutter](/services/gutters) and [siding](/services/siding) pages for what each job involves.
+
 ## Where else do you work near Malvern?
 
 Up the road in [Hot Springs](/service-areas/hot-springs), northeast in [Benton](/service-areas/benton), and south in [Arkadelphia](/service-areas/arkadelphia).
