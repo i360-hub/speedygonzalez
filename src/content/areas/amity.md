@@ -1,16 +1,15 @@
 ---
 city: Amity
 metaTitle: Roofing Contractors in Amity, AR | Speedy Gonzalez
-metaDescription: Roofers in Amity, AR. Roof repair, replacement, and storm damage help across Clark County. We drive out rural. Call 501-359-5550.
+metaDescription: Roofers in Amity, AR. Hail checks, leak repair, and metal roofs for homes and farm buildings in Clark County. Free inspections. Call 501-359-5550.
 h1: Roofing Contractors in Amity, Arkansas
-localIntro: Amity sits in northwestern Clark County on Highway 8, with the Caddo River running just to the north down toward DeGray Lake. It is rural, so a lot of roofers skip it. We drive out from Hot Springs, and the inspection is still free.
+localIntro: Amity is on Highway 8 in the northwest corner of Clark County, with the Caddo River just to the north. Big hail has landed close by twice since 2023. If no one has been on your roof since, we will come look for free.
 landmarks:
   - Downtown Amity
   - Caddo River
+  - Alpine
   - DeGray Lake
   - Highway 8
-  - Ouachita National Forest
-  - Clark County
 servicesOffered:
   - roof-replacement
   - shingle-roofing
@@ -22,73 +21,55 @@ servicesOffered:
   - gutters
   - siding
 faqs:
-  - q: Do you drive out to Amity?
-    a: Yes. Amity sits on Highway 8 in northwestern Clark County, about 27 miles up the road from Arkadelphia and roughly an hour from our shop at 207 Albert Pike Rd in Hot Springs. Plenty of roofers will not make the drive out to Clark County for a rural job. We will, and the inspection and estimate are still free.
-  - q: Do you charge extra for a rural job in Amity?
-    a: No. Inspections and estimates are free in Amity the same as they are in town. The drive is our problem, not something we add to your bill. It helps if you tell us about your driveway and gate when you call, so we bring the right truck the first time.
-  - q: Does Amity get enough storms to worry about my roof?
-    a: Yes. Clark County sits in the same severe weather belt as the rest of central Arkansas, and hail and straight-line wind roll through every spring. Most of the damage we find here is wind and hail, not a direct hit. Both can end a roof, and both are often covered by insurance.
-  - q: Is a metal roof a good idea out here?
-    a: Often, yes. The country around Amity is wooded and close to the Ouachita National Forest, so limbs fall and wet leaves sit. Metal handles that better than shingles and lasts 40 to 70 years. That is worth a lot when you are a long gravel drive from the nearest crew.
-  - q: How fast can you get to a leak in Amity?
-    a: A bit longer than a call in town, but we get there. Call 501-359-5550 and say water is getting in, and we move that job up. We can tarp the roof to stop the damage while we schedule the real repair, so a small leak does not turn into a ceiling.
+  - q: How far do you drive to get to Amity?
+    a: About an hour from our Hot Springs shop. We take US 70 to Glenwood and Highway 8 down to Amity. You do not pay for the drive or for the inspection.
+  - q: Can you roof the house and the barn on one trip?
+    a: Ask us to price both when we come out. It saves a second trip and one more day of trucks on your road. They do not have to match. Plenty of people put shingles on the house and plain metal on the barn.
+  - q: My metal roof has dents from hail. Is it ruined?
+    a: Not always. A dent is often only a mark. What matters is the coating, the seams, and the screws. If those are fine, the roof still sheds water. Check your policy too, since some do not pay for dents that do not leak.
+  - q: What should I do first if my roof leaks at night?
+    a: Catch the water and move what you can. If the ceiling is bulging, stay out from under it. Then call 501-359-5550. We answer 24 hours a day and can set up a tarp.
 heroImage: /images/hail-inspection
 order: 9
+nearby:
+  - glenwood
+  - arkadelphia
+  - mount-ida
 ---
 
-## Do you cover Amity and Clark County?
+## How close has big hail come to Amity?
 
-Yes. Amity sits on Highway 8 in northwestern Clark County, about an hour from our shop at 207 Albert Pike Rd. Our Hot Springs crews run down that way, and Clark County is real service territory for us.
+Close. On April 8, 2024, baseball-size hail fell at Alpine, just down the road, by [National Weather Service](https://www.weather.gov/media/lzk/lzkapr24.pdf) records. The summer before, on June 14, 2023, four-inch stones hit [out by DeGray](https://www.weather.gov/media/lzk/lzkjun23.pdf). Both are in Clark County.
 
-You get the same free inspection, the same crews, and the same written price a Hot Springs homeowner gets.
+Out here there may be no neighbor close enough to tell you what hit. So check for yourself. Walk around and look at the soft metal first.
 
-## Do rural jobs cost more out here?
-
-No. Free inspections and free estimates apply in Amity the same as in town. The drive down Highway 8 is ours to cover, not something we tack onto your bill.
-
-One thing helps. When you call, tell us what the road in is like. A long gravel grade, a low branch over the lane, or a locked gate all change which truck and trailer we load. Say so up front and we roll in ready the first trip, not the second.
-
-## What wears out a roof around Amity?
-
-Weather and the woods, mostly. Clark County catches the same spring hail and straight-line wind as the rest of central Arkansas, and the Caddo bottoms and the Ouachita National Forest do the slow damage the rest of the year.
-
-| Around Amity | What it does to a roof |
+| Look at | A sign of hail |
 | --- | --- |
-| Spring hail off the Ouachitas | Bruises shingles, strips the granules |
-| Caddo River bottom humidity | Keeps decking damp, rots the edges |
-| Pine litter from the forest | Packs the valleys, holds water on the roof |
-| Straight-line wind | Peels ridge caps and lifts shingles |
+| Gutters and downspouts | Round dents, piles of grit |
+| The truck and the mailbox | New dings on top |
+| Window screens | Small tears |
+| The propane tank or a shed roof | Clean spots where paint was hit |
 
-If a storm hits, call 501-359-5550. We get up there fast and tarp anything letting water in.
+See two of those? Have us check the roof. Read how [hail damage repair](/services/hail-damage-repair) works.
 
-## What roof works best around Amity?
+## Does living near the Caddo change my roof?
 
-For a lot of homes out here, metal. Lots near the forest sit under hardwood and pine, and the limbs and litter never let up on a shingle roof.
+It can. Low ground by the river holds fog and damp air, and wood that stays damp goes soft. The first place it shows is the edge of the roof, right behind the gutter. Push on the fascia board. If it gives, water has been getting in.
 
-A [metal roof](/services/metal-roofing) sheds all of that and runs 40 to 70 years before you think about it again. Out here that means fewer crews coming back down Highway 8.
+That is a repair if you catch it early. See [soffit and fascia repair](/services/soffit-fascia-repair).
 
-When a [shingle roof](/services/shingle-roofing) fits your house and budget better, we will say so and install that instead.
+## What roof makes sense on a farm or a few acres?
 
-## Do you work on places near the Caddo River and DeGray Lake?
+Match the roof to the building. For barns, hay sheds, and shops, exposed fastener metal is the best value. For the house, you can go with [shingles](/services/shingle-roofing) or a nicer [metal roof](/services/metal-roofing). Metal costs more up front and lasts 40 to 70 years.
 
-Yes. The Caddo River runs just north of Amity and feeds DeGray Lake, and the water draws cabins and second homes. A lot of those owners live in Little Rock or Dallas and only get out on weekends.
+Check barn screws every few years. The rubber washers dry out long before the metal does.
 
-So we work by photo. We shoot the roof before and after and send it, and you decide on your own time without driving down.
+## When is it time to stop patching?
 
-## What roofing services do you offer in Amity?
+When you are fixing a new spot every year. Patches make sense on a sound roof. On a worn one, you pay for the trip each time and still end up buying the roof. We will tell you which one you have and put it in writing.
 
-The whole range for a home like yours. We install [shingle roofs](/services/shingle-roofing) and [metal roofs](/services/metal-roofing).
+Here is what goes into a full [roof replacement](/services/roof-replacement).
 
-We also do [roof repair](/services/roof-repair), [leak repair](/services/roof-leak-repair), [storm damage repair](/services/storm-damage-repair), [hail damage repair](/services/hail-damage-repair), [gutters](/services/gutters), and [siding](/services/siding).
+## Who else do you work for around Amity?
 
-## Are you a licensed Arkansas roofer?
-
-Yes. Arkansas Roofing License RR0540931024 and Home Improvement License 0378510824. Over 20 years of work, 500 plus projects, and 20 trained people on staff.
-
-We are rated 4.9. Inspections and estimates are free.
-
-## Where else do you work near Amity?
-
-Southeast in [Arkadelphia](/service-areas/arkadelphia), northeast to [Hot Springs](/service-areas/hot-springs), and north toward [Mount Ida](/service-areas/mount-ida). We also cover [Glenwood](/service-areas/glenwood), 7 miles up Highway 8.
-
-[Contact us](/contact) or call 501-359-5550. We answer 24 hours a day, seven days a week.
+We cover [Glenwood](/service-areas/glenwood), seven miles up Highway 8, and [Arkadelphia](/service-areas/arkadelphia) across the county. We are a licensed Arkansas roofer, RR0540931024, with our own crews. See [real jobs](/jobs) or [contact us](/contact).

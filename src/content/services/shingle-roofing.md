@@ -67,7 +67,7 @@ You get a walk-through before we pull out. If something looks off to you, we fix
 
 ## When should I replace my shingle roof instead of repairing it?
 
-Replace it when the wear is everywhere, not in one spot. Curling shingles across the whole roof, piles of granules in your [gutters](/services/gutters), and bare patches all point to a roof at the end of its life.
+Replace it when the wear is everywhere, not in one spot. Curling shingles across the whole roof, piles of granules in your [gutters](/services/gutters), and bare patches all point to a roof at the end of its life. See what a full [roof replacement](/services/roof-replacement) includes.
 
 A single missing shingle after a windy night is different. That is a [roof repair](/services/roof-repair), and it costs a small fraction of a full replacement.
 

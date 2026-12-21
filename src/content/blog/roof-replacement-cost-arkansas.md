@@ -57,7 +57,7 @@ Then you get one written number. It does not move unless we open the roof and fi
 
 ## Should you repair instead of replace?
 
-Repair if the roof is sound and the problem is small. Replace if the roof is near the end of its life or the damage is spread out. A repair on a 22 year old shingle roof is money you spend twice, because the rest of it is failing at the same rate.
+Repair if the roof is sound and the problem is small. Choose a [roof replacement](/services/roof-replacement) if the roof is near the end of its life or the damage is spread out. A repair on a 22 year old shingle roof is money you spend twice, because the rest of it is failing at the same rate.
 
 We will tell you which one you need. If your roof has good years left, we say so.
 

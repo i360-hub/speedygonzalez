@@ -92,7 +92,7 @@ We trace every leak before we fix it, so you pay for one repair, not three.
 
 Then a leak repair is a bandage. If shingles are curling across the roof, granules fill your [gutters](/services/gutters), and the roof is past 20 years old, patching one leak just delays the next.
 
-We will tell you that honestly. Sometimes the right answer is [shingle roofing](/services/shingle-roofing) or [metal roofing](/services/metal-roofing) instead.
+We will tell you that honestly. Sometimes the right answer is a full [roof replacement](/services/roof-replacement) with [shingle roofing](/services/shingle-roofing) or [metal roofing](/services/metal-roofing).
 
 If the roof still has life in it, we do the repair and you keep your money. See [roof repair](/services/roof-repair) for the full picture.
 

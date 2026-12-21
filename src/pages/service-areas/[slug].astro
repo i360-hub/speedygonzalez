@@ -9,7 +9,7 @@ import ReviewStrip from '../../components/ReviewStrip.astro';
 import AreaJobs from '../../components/AreaJobs.astro';
 import { regionalReviewPages } from '../../data/reviews';
 import { faqSchema, localAreaSchema } from '../../data/schema';
-import { slugToService } from '../../data/areas';
+import { slugToCity, slugToService } from '../../data/areas';
 import { business, telHref } from '../../data/business';
 
 export async function getStaticPaths() {
@@ -92,7 +92,7 @@ const localPhone = business.phones.primary;
       {
         d.landmarks?.length ? (
           <div class="card">
-            <h2>Neighborhoods we cover</h2>
+            <h2>Around {d.city}</h2>
             <ul class="plain">
               {d.landmarks.map((l) => (
                 <li>{l}</li>
@@ -106,7 +106,13 @@ const localPhone = business.phones.primary;
         <h2>Nearby areas</h2>
         <ul class="links">
           <li><a href="/service-areas">All service areas</a></li>
-          <li><a href="/service-areas/hot-springs">Hot Springs</a></li>
+          {
+            (d.nearby ?? ['hot-springs']).map((slug) => (
+              <li>
+                <a href={`/service-areas/${slug}`}>{slugToCity(slug)}</a>
+              </li>
+            ))
+          }
           <li><a href="/reviews">Read local reviews</a></li>
         </ul>
       </div>

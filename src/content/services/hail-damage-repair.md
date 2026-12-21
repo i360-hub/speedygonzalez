@@ -69,7 +69,7 @@ If your roof is fine, we tell you it is fine. We do not talk anyone into a claim
 
 ## What are my options after a hail claim?
 
-You can replace the shingles with the same thing, step up to impact-rated shingles, or switch to metal. Impact-rated shingles cost more but handle the next storm better.
+If the claim covers a full [roof replacement](/services/roof-replacement), you can go back with the same shingles, step up to impact-rated shingles, or switch to metal. Impact-rated shingles cost more but handle the next storm better.
 
 Metal is the long game. It dents, but it rarely leaks, and it lasts 40 to 70 years. Read more on our [metal roofing](/services/metal-roofing) page.
 

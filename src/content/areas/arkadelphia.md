@@ -1,16 +1,16 @@
 ---
 city: Arkadelphia
 metaTitle: Roofing Contractors in Arkadelphia, AR | Speedy Gonzalez
-metaDescription: Roofers in Arkadelphia, AR. Roof repair, replacement, and storm damage help for Clark County homes and rentals. Free estimates. Call 501-359-5550.
+metaDescription: Roofers in Arkadelphia, AR for homes, college rentals, and downtown flat roofs. Storm and hail help in Clark County. Free estimates. 501-359-5550.
 h1: Roofing Contractors in Arkadelphia, Arkansas
-localIntro: Arkadelphia is a college town on I-30 in Clark County, home to Henderson State and Ouachita Baptist. We roof houses, rentals, and small commercial buildings across the area.
+localIntro: Arkadelphia rebuilt a lot of roofs after the 1997 tornado. Those roofs are almost 30 years old now. We inspect homes, college rentals, and downtown flat roofs, and we do it free.
 landmarks:
   - Henderson State University
   - Ouachita Baptist University
   - Downtown Arkadelphia
   - Clark County Courthouse
   - Ouachita River
-  - Interstate 30 corridor
+  - DeGray
 servicesOffered:
   - roof-replacement
   - shingle-roofing
@@ -25,66 +25,56 @@ servicesOffered:
   - siding
 faqs:
   - q: Do you travel to Arkadelphia for roofing work?
-    a: Yes. Arkadelphia sits on I-30 south of Malvern, and our Hot Springs crews run down there regularly. Clark County is part of our service area. Call 501-359-5550 and we will set a free inspection, same as we would for a home in Hot Springs.
-  - q: Does Arkadelphia get tornadoes?
-    a: Yes. Arkadelphia took a direct hit from a major tornado in 1997, and Clark County still sees severe spring weather every year. Most storm damage we find here is wind and hail, not a direct hit. Both can end a roof, and both are often covered by insurance.
-  - q: Do you work on rental houses near the universities?
-    a: Yes. Arkadelphia has a lot of rental property around Henderson State and Ouachita Baptist. We work with landlords and property owners who need a straight answer and a firm price. We photograph the roof so you can decide without driving over to look.
-  - q: Can you roof a small commercial building in Arkadelphia?
-    a: Yes. Many downtown and commercial buildings have low slope roofs, and those need TPO instead of shingles. We install TPO flat roofing and handle the flashing and drains that go with it. A shingle roof on a flat building will always leak.
+    a: Yes. We come down through Malvern and take I-30 south. Clark County is part of our service area. The inspection is free, and so is the estimate.
+  - q: Can you roof a rental between tenants?
+    a: Tell us your move-out and move-in dates when you call. Most shingle roofs take one to two days, so a short gap can be enough. Rain can push it, so do not book it for the last day before a lease starts.
+  - q: Who handles roof permits in Arkadelphia?
+    a: The city Building Department at 700 Clay Street. Ask what your job needs before work starts. If your place is out in the county, ask if the city rules apply to you.
   - q: How do I know if wind damaged my roof?
-    a: Look for missing shingles, lifted edges, and shingle pieces in your yard. Wind damage is often easier to spot than hail damage. Even so, the worst of it is usually up on the roof where you cannot see it. We inspect free and show you photos of what we find.
+    a: Walk the yard first and look for pieces of shingle. Then look at the ridge and the edges, since wind starts there. A shingle can also lift and lie back down, and you will not see that from the ground. We will.
 heroImage: /images/roof-inspection
 order: 6
+nearby:
+  - malvern
+  - amity
+  - hot-springs
 ---
 
-## Do you cover Arkadelphia and Clark County?
+## Is a roof from the 1997 tornado rebuild worn out?
 
-Yes. Arkadelphia sits on I-30 south of Malvern, and our crews run down there from our Hot Springs shop. Clark County is real service territory for us.
+If it is shingles, almost surely. On March 1, 1997, an F4 tornado hit Arkadelphia. The [National Weather Service](https://www.weather.gov/media/pub/pdf/sdata/031997.pdf) says more than 1,000 homes and businesses were badly damaged or destroyed. A roof put on that year is close to 30 now. Shingles here last 15 to 25.
 
-You get the same free inspection, the same crews, and the same written price a Hot Springs homeowner gets.
+Not sure how old yours is? Check your closing papers, or ask the last owner. We can also tell a lot from the wear. If it is time, see what a [roof replacement](/services/roof-replacement) includes.
 
-## Does Arkadelphia have a storm problem?
+## What should a landlord near the colleges look for?
 
-It has an Arkansas storm problem. Arkadelphia took a direct hit from a major tornado in 1997, and severe spring weather still rolls through Clark County every year.
+Look at the ceilings when a tenant moves out. Renters do not always report a small stain, so it grows all year. If you own a house near Henderson State or Ouachita Baptist, make the roof part of your turnover list.
 
-Most of what we see is wind and hail, not a direct hit. That is still enough to finish a roof.
+| When | What to check |
+| --- | --- |
+| At move-out | Ceiling stains, closets, bath fans |
+| Each fall | Leaves in valleys and gutters |
+| After hail or wind | Grit at the downspouts, loose tabs |
+| Before you buy | Age of the roof, number of layers |
 
-| Storm type | What it does | What to look for |
-| --- | --- | --- |
-| Hail | Knocks off granules | Grit in the gutters |
-| Straight-line wind | Lifts and tears shingles | Shingles in the yard |
-| Tornado | Structural damage | Call us right away |
-| Heavy rain | Finds old flashing | Ceiling stains inside |
+We send photos and a written price, so you can decide from out of town.
 
-If a storm hits, call us at 501-359-5550. We tarp active leaks to stop water getting in.
+## Did the June 2023 hail reach Arkadelphia?
 
-## Do you work on rentals near the universities?
+Yes, and it was worse by the lake. On June 14, 2023, the [National Weather Service](https://www.weather.gov/media/lzk/lzkjun23.pdf) logged one-inch hail in Arkadelphia. Out by DeGray, it logged four-inch stones. That is about the size of a softball.
 
-Yes. Arkadelphia has a lot of rental houses around Henderson State and Ouachita Baptist. Landlords need a fast answer and a firm number, not a sales pitch.
+One-inch hail can bruise an old shingle. Four-inch hail can break a new one. If you have a place near DeGray and no one has looked since, start with [hail damage repair](/services/hail-damage-repair).
 
-We photograph the roof and send you what we find. You decide without driving over.
+## Why do downtown flat roofs keep leaking?
 
-## What about downtown commercial buildings?
+Water has nowhere to go. A store with a low roof needs a membrane, good drains, and tight edges at the wall. Tar patches on top of tar patches just hide the problem. The leak shows up twenty feet from where the water came in.
 
-Those usually need something different. Low slope commercial roofs cannot take shingles. They need [TPO flat roofing](/services/tpo-flat-roofing), with proper flashing and drains.
+We install [TPO flat roofing](/services/tpo-flat-roofing) and work on [commercial roofs](/services/commercial-roofing).
 
-Put shingles on a flat roof and it will leak. Every time.
+## Can you fix a leak without replacing the roof?
 
-## What roofing services do you offer in Arkadelphia?
+Often, yes. If one pipe boot or one piece of flashing failed, that is a [leak repair](/services/roof-leak-repair), and it is a small job. We will show you the photo of what failed. If the whole roof is going, we will show you that too.
 
-The whole range. We install [shingle roofs](/services/shingle-roofing) and [metal roofs](/services/metal-roofing).
+## How do I set up a free inspection in Arkadelphia?
 
-We also do [roof repair](/services/roof-repair), [leak repair](/services/roof-leak-repair), [storm damage repair](/services/storm-damage-repair), [hail damage repair](/services/hail-damage-repair), [gutters](/services/gutters), and [siding](/services/siding).
-
-## Are you licensed for work in Clark County?
-
-Yes. We hold Arkansas Roofing License RR0540931024 and Home Improvement License 0378510824. Over 20 years of work, 500 plus projects, and 20 trained people on staff.
-
-We are rated 4.9. Inspections and estimates are free.
-
-## Where else do you work near Arkadelphia?
-
-North in [Malvern](/service-areas/malvern), on up to [Hot Springs](/service-areas/hot-springs), and east in [Pine Bluff](/service-areas/pine-bluff).
-
-[Contact us](/contact) or call 501-359-5550. We answer 24 hours a day, seven days a week.
+Call 501-359-5550 or [contact us](/contact). We answer 24 hours a day. We are licensed in Arkansas under RR0540931024. On the way down we also work in [Malvern](/service-areas/malvern), and we cover [Amity](/service-areas/amity) on the other side of the county.

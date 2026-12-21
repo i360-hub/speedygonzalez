@@ -66,7 +66,7 @@ Our inspection takes about 30 minutes and costs nothing.
 
 ## Should I repair or replace my roof?
 
-Repair when the trouble is in one spot and the rest of the roof is sound. Replace when the wear covers the whole roof or the roof is past 20 years old. Patching a worn-out roof just moves the leak somewhere else.
+Repair when the trouble is in one spot and the rest of the roof is sound. Replace when the wear covers the whole roof or the roof is past 20 years old. Patching a worn-out roof just moves the leak somewhere else. If that is where you are, read about [roof replacement](/services/roof-replacement).
 
 We will tell you which one you have. If a small repair buys you five more years, we do the repair.
 

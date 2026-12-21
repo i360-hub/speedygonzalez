@@ -66,7 +66,7 @@ You get a real number, in writing, before anything starts. We do not quote roofs
 
 ## Do you help with insurance claims?
 
-Yes. If hail or wind damaged your old roof, your insurance may pay to replace it. We inspect the roof for free, document the damage with photos, and meet your adjuster on site.
+Yes. If hail or wind damaged your old roof, your insurance may pay for a [roof replacement](/services/roof-replacement). We inspect the roof for free, document the damage with photos, and meet your adjuster on site.
 
 We have handled hundreds of storm claims across Garland County. We do not pressure you to file. If your roof is fine, we tell you it is fine.
 

@@ -37,6 +37,8 @@ const areas = defineCollection({
     faqs: z.array(faq).min(3),
     heroImage: z.string(),
     order: z.number().default(0),
+    // Area slugs for the "Nearby areas" card. Pick real neighbors of this city.
+    nearby: z.array(z.string()).optional(),
     // Job story ids from src/data/jobs.ts shown on the page (AreaJobs.astro).
     jobs: z.array(z.string()).optional(),
     // Required in spirit whenever none of `jobs` happened in this city: it says

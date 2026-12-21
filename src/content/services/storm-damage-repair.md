@@ -71,7 +71,7 @@ We never talk you into filing a claim you do not need. If your roof is fine, we 
 
 ## What does the repair actually involve?
 
-It depends on the damage. Sometimes we replace a section of shingles and flashing. Sometimes a limb went through the decking and we rebuild that part of the roof. Big storms mean a full replacement.
+It depends on the damage. Sometimes we replace a section of shingles and flashing. Sometimes a limb went through the decking and we rebuild that part of the roof. Big storms can mean a full [roof replacement](/services/roof-replacement).
 
 If it is a full replacement, this is a good moment to consider [metal roofing](/services/metal-roofing). Metal handles hail and wind far better than shingles.
 
