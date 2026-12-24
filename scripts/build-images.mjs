@@ -61,6 +61,11 @@ await sharp(`${SRC}/SPEEDY-GONZALEZ-ROOFING-wh.png`)
   .png({ compressionLevel: 9, palette: true })
   .toFile('./public/logo-white.png');
 
+// Pages show the WebP copies. logo.png stays for the JSON-LD logo URL.
+for (const name of ['logo', 'logo-white']) {
+  await sharp(`./public/${name}.png`).webp({ lossless: true, effort: 6 }).toFile(`./public/${name}.webp`);
+}
+
 await sharp(`${SRC}/315007268_825543838752894_1363591010502945079_n.jpg`)
   .resize(1200, 630, { fit: 'cover', position: 'north' })
   .jpeg({ quality: 80, mozjpeg: true })

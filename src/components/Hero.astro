@@ -1,6 +1,6 @@
 ---
 import { business, telHref, rating } from '../data/business';
-import { srcset, fallback, HERO_SIZES } from '../data/images';
+import { srcset, fallback, heroAlt, HERO_SIZES } from '../data/images';
 
 export interface Props {
   eyebrow?: string;
@@ -26,7 +26,7 @@ const { eyebrow, h1, summary, image, large = false } = Astro.props;
           src={fallback(image)}
           srcset={srcset(image, 'jpg')}
           sizes={HERO_SIZES}
-          alt=""
+          alt={heroAlt(image)}
           width="1600"
           height="900"
           fetchpriority="high"
