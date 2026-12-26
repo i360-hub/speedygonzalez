@@ -54,7 +54,7 @@ If the gutter caused the damage, we fix or replace it so the new wood stays dry.
 
 ## Who does the work?
 
-Our own people do. We are a licensed Arkansas roofing contractor, license number RR0540931024, and have worked around Hot Springs for over 20 years. We answer the phone 24 hours a day and speak English and Spanish.
+Our own people do. We are a licensed Arkansas roofing contractor, license number 0378510527, and have worked around Hot Springs for over 20 years. We answer the phone 24 hours a day and speak English and Spanish.
 
 If your roof needs work too, see [roof repair](/services/roof-repair).
 

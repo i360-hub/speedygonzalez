@@ -77,4 +77,4 @@ Often, yes. If one pipe boot or one piece of flashing failed, that is a [leak re
 
 ## How do I set up a free inspection in Arkadelphia?
 
-Call 501-359-5550 or [contact us](/contact). We answer 24 hours a day. We are licensed in Arkansas under RR0540931024. On the way down we also work in [Malvern](/service-areas/malvern), and we cover [Amity](/service-areas/amity) on the other side of the county.
+Call 501-359-5550 or [contact us](/contact). We answer 24 hours a day. We are licensed in Arkansas under 0378510527. On the way down we also work in [Malvern](/service-areas/malvern), and we cover [Amity](/service-areas/amity) on the other side of the county.

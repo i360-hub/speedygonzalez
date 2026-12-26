@@ -55,7 +55,7 @@ See our [metal roofing](/services/metal-roofing) and [roof replacement](/service
 
 ## Who installs the skylight?
 
-Our own people do. We are a licensed Arkansas roofing contractor, license number RR0540931024, and have roofed around Hot Springs for over 20 years. We answer 24 hours a day and speak English and Spanish.
+Our own people do. We are a licensed Arkansas roofing contractor, license number 0378510527, and have roofed around Hot Springs for over 20 years. We answer 24 hours a day and speak English and Spanish.
 
 ## Where do you install skylights?
 

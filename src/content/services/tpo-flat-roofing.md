@@ -87,7 +87,7 @@ We tell you which one you have after we look at it.
 
 Yes. TPO is the go-to for shops, offices, and small commercial buildings across Garland County. We can often work around your business hours.
 
-We are licensed in Arkansas, license number RR0540931024, and we are based at 207 Albert Pike Rd in Hot Springs. Our own crews do the work. We do not hand your job to a subcontractor.
+We are licensed in Arkansas, license number 0378510527, and we are based at 207 Albert Pike Rd in Hot Springs. Our own crews do the work. We do not hand your job to a subcontractor.
 
 ## Where do you install flat roofs?
 

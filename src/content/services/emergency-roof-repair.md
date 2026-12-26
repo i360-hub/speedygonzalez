@@ -88,6 +88,6 @@ We photograph the damage and write it up. We can meet your adjuster on the roof,
 
 ## Who shows up at my house?
 
-Our own crew. We are a licensed Arkansas roofer, license number RR0540931024. Our shop is at 207 Albert Pike Rd in Hot Springs. We have roofed here for over 20 years, with 20 trained people on staff.
+Our own crew. We are a licensed Arkansas roofer, license number 0378510527. Our shop is at 207 Albert Pike Rd in Hot Springs. We have roofed here for over 20 years, with 20 trained people on staff.
 
 We serve [Hot Springs](/service-areas/hot-springs), [Hot Springs Village](/service-areas/hot-springs-village), [Benton](/service-areas/benton), [Bryant](/service-areas/bryant), and [Malvern](/service-areas/malvern). Call 501-359-5550 or [contact us](/contact).

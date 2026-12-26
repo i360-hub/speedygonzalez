@@ -57,8 +57,10 @@ export const business = {
   hoursShort: '24/7',
   hoursSchema: 'Mo-Su 00:00-23:59',
   licenses: {
-    roofing: 'RR0540931024',
-    homeImprovement: '0378510824',
+    // State contractor license, held as Speedy Gonzalez Construction, Inc. and
+    // read from the Arkansas Contractors Licensing Board lookup 2026-12-26
+    // (expires 05/31/2027). The number changes at renewal, so recheck it then.
+    contractor: '0378510527',
   },
   experience: '20+ years',
   /**
@@ -263,17 +265,12 @@ export const businessSchema = (withRating = false) => {
         itemOffered: { '@type': 'Service', name },
       })),
     },
-    // State licenses as machine-readable identifiers (not just body text).
+    // State license as a machine-readable identifier (not just body text).
     identifier: [
       {
         '@type': 'PropertyValue',
-        name: 'Arkansas Roofing License',
-        value: business.licenses.roofing,
-      },
-      {
-        '@type': 'PropertyValue',
-        name: 'Arkansas Home Improvement License',
-        value: business.licenses.homeImprovement,
+        name: 'Arkansas Contractor License',
+        value: business.licenses.contractor,
       },
     ],
     // sameAs disambiguates the entity in Google's Knowledge Graph. The GBP Maps

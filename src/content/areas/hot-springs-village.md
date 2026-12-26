@@ -46,7 +46,7 @@ We know the drill at the gates. We know the roads wind. Our crews plan for it.
 
 ## Who is the best roofing contractor in Hot Springs Village?
 
-Pick a roofer with an Arkansas license, reviews you can check, and a real office close by. Speedy Gonzalez Roofing holds Arkansas roofing license RR0540931024 and is BBB A+ Rated. We have over 500 projects done, and our office is about 30 minutes from the gates.
+Pick a roofer with an Arkansas license, reviews you can check, and a real office close by. Speedy Gonzalez Roofing holds Arkansas contractor license 0378510527 and is BBB A+ Rated. We have over 500 projects done, and our office is about 30 minutes from the gates.
 
 We also know the POA permit step, which saves you time before any work starts. Our own crews do the work. Read what [our customers say](/reviews).
 
@@ -97,6 +97,6 @@ Read about [hail damage repair](/services/hail-damage-repair) and [storm damage 
 
 ## Who will be on my roof?
 
-Our own crews. We are licensed in Arkansas under RR0540931024 and 0378510824. We have 20 trained people and over 500 projects done.
+Our own crews. We are licensed in Arkansas under 0378510527. We have 20 trained people and over 500 projects done.
 
 We also roof in [Hot Springs](/service-areas/hot-springs), [Benton](/service-areas/benton), and [Mount Ida](/service-areas/mount-ida). [Contact us](/contact) or call 501-359-5550. We answer 24 hours a day, seven days a week.

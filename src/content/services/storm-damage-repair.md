@@ -79,7 +79,7 @@ For a smaller job, see [roof repair](/services/roof-repair) or [roof leak repair
 
 ## Who is doing the work on my roof?
 
-Our own crews. We are a licensed Arkansas roofing contractor, license number RR0540931024, based at 207 Albert Pike Rd in Hot Springs. We have roofed here for over 20 years with 20 trained people on staff.
+Our own crews. We are a licensed Arkansas roofing contractor, license number 0378510527, based at 207 Albert Pike Rd in Hot Springs. We have roofed here for over 20 years with 20 trained people on staff.
 
 After a big storm, out-of-state crews show up chasing work and leave when the season ends. We are here year-round.
 

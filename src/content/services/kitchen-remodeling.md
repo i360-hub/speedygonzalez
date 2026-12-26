@@ -18,7 +18,7 @@ faqs:
   - q: Do you handle the whole kitchen job?
     a: Yes. One contractor runs your job from the first visit through cleanup. You do not have to line up a separate crew for the floor, the walls, and the paint.
   - q: Are you licensed for remodeling work?
-    a: Yes. We hold Arkansas home improvement license 0378510824 and Arkansas roofing license RR0540931024. We carry insurance too. Ask to see proof before any work starts and we will show you.
+    a: Yes. We hold Arkansas contractor license 0378510527. We carry insurance too. Ask to see proof before any work starts and we will show you.
 ---
 
 ## What kitchen remodeling work do you do?

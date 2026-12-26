@@ -72,4 +72,4 @@ Here is what goes into a full [roof replacement](/services/roof-replacement).
 
 ## Who else do you work for around Amity?
 
-We cover [Glenwood](/service-areas/glenwood), seven miles up Highway 8, and [Arkadelphia](/service-areas/arkadelphia) across the county. We are a licensed Arkansas roofer, RR0540931024, with our own crews. See [real jobs](/jobs) or [contact us](/contact).
+We cover [Glenwood](/service-areas/glenwood), seven miles up Highway 8, and [Arkadelphia](/service-areas/arkadelphia) across the county. We are a licensed Arkansas roofer, license number 0378510527, with our own crews. See [real jobs](/jobs) or [contact us](/contact).

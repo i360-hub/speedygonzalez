@@ -87,7 +87,7 @@ We are [Hot Springs roofers](/) who work all over Garland County. Learn more abo
 
 ## Who should look at your roof?
 
-Our own crews. We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under RR0540931024. Over 20 years here, more than 500 projects, and 20 trained people on staff. We have handled hundreds of storm claims across Garland County.
+Our own crews. We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under 0378510527. Over 20 years here, more than 500 projects, and 20 trained people on staff. We have handled hundreds of storm claims across Garland County.
 
 Storm season coming or already through? [Contact us](/contact) or call 501-359-5550 for a free inspection and estimate. We answer 24 hours a day, seven days a week.
 

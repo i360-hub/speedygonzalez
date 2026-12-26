@@ -85,11 +85,11 @@ See every town on our [service areas](/service-areas) page.
 
 Pick a hail damage roofer with an Arkansas license, a real address in town, and reviews from people near you. After a big storm, crews from out of state often come through. When a hail roof has a problem a year later, you want a roofer who is still here to fix it.
 
-You can [check a roofer's Arkansas license](/blog/check-roofer-license-arkansas) in a few minutes. Ours is RR0540931024.
+You can [check a roofer's Arkansas license](/blog/check-roofer-license-arkansas) in a few minutes. Ours is 0378510527.
 
 ## Who do you send to my house?
 
-Our own crews. We are a licensed Arkansas roofing contractor, license number RR0540931024, at 207 Albert Pike Rd in Hot Springs. Over 20 years here, 20 trained people on staff.
+Our own crews. We are a licensed Arkansas roofing contractor, license number 0378510527, at 207 Albert Pike Rd in Hot Springs. Over 20 years here, 20 trained people on staff.
 
 After a big hail storm, out-of-state crews flood the area and vanish when the season ends. We are still here, at the same address, when you need us again.
 

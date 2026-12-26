@@ -21,7 +21,7 @@ faqs:
   - q: Should I repair my roof or replace it?
     a: Repair when the damage is in one area and your roof still has years left. Replace when shingles are curling all over, granules fill your gutters, or the roof is past 20 years old. Our free inspection tells you which one you are looking at.
   - q: Will a repair void my roof warranty?
-    a: A proper repair by a licensed roofer should not. Bad patch jobs by a handyman can. We are a licensed Arkansas roofing contractor, license number RR0540931024, and we repair roofs the way the material is meant to be installed.
+    a: A proper repair by a licensed roofer should not. Bad patch jobs by a handyman can. We are a licensed Arkansas roofing contractor, license number 0378510527, and we repair roofs the way the material is meant to be installed.
   - q: Do you do roof maintenance?
     a: Yes. We inspect your roof, fix small problems, and check your gutters while we are up there. A cracked pipe boot or a loose shingle caught early is a small job. Left alone, it turns into a leak. Call 501-359-5550 to set up a visit.
   - q: Do you fix roofs you did not install?
@@ -100,7 +100,7 @@ For bigger jobs inside the house, see [construction and remodeling](/services/co
 
 ## Who should I call for roof repair in Hot Springs?
 
-Call a licensed local roofer with its own crews and a shop in town. We are a licensed Arkansas roofing contractor, license number RR0540931024, and have fixed roofs around Hot Springs for over 20 years. We answer 24 hours a day, speak English and Spanish, and tell you plainly if a repair will hold.
+Call a licensed local roofer with its own crews and a shop in town. We are a licensed Arkansas roofing contractor, license number 0378510527, and have fixed roofs around Hot Springs for over 20 years. We answer 24 hours a day, speak English and Spanish, and tell you plainly if a repair will hold.
 
 You can [check any Arkansas roofer's license](/blog/check-roofer-license-arkansas) before you hire them. We hope you do.
 

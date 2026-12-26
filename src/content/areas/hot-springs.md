@@ -80,7 +80,7 @@ We never pressure you to file. See [hail damage repair](/services/hail-damage-re
 
 ## Are you licensed to roof in Arkansas?
 
-Yes. We hold Arkansas Roofing License RR0540931024 and Home Improvement License 0378510824. We have 20 trained people on staff and over 500 projects behind us.
+Yes. We hold Arkansas contractor license 0378510527. We have 20 trained people on staff and over 500 projects behind us.
 
 We are rated 4.9 by our customers.
 

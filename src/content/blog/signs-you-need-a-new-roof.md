@@ -85,6 +85,6 @@ Compare [shingle roofing](/services/shingle-roofing) and [metal roofing](/servic
 
 Get a free inspection. We climb up, photograph what is there, and show you the pictures. Then you decide with your own roof in front of you instead of a guess. If it has good years left, we tell you that and we leave.
 
-We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under RR0540931024. Over 20 years here, more than 500 projects, 20 trained people, and a 4.9 rating. We are the [Hot Springs roofers](/) who serve all of Garland County. Sometimes a [roof repair](/services/roof-repair) is the whole answer. Other times it is a full [roof replacement](/services/roof-replacement).
+We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under 0378510527. Over 20 years here, more than 500 projects, 20 trained people, and a 4.9 rating. We are the [Hot Springs roofers](/) who serve all of Garland County. Sometimes a [roof repair](/services/roof-repair) is the whole answer. Other times it is a full [roof replacement](/services/roof-replacement).
 
 Seeing any of these signs? [Contact us](/contact) or call 501-359-5550 for a free inspection and estimate. We answer 24 hours a day, seven days a week.

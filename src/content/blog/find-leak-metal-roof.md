@@ -86,7 +86,7 @@ For the long view, read [how long a metal roof lasts and what fails first](/blog
 
 ## Who fixes it?
 
-Our own crews. We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under RR0540931024. We have been roofing Garland County for over 20 years with 20 trained people on staff.
+Our own crews. We are at 207 Albert Pike Rd in Hot Springs, licensed in Arkansas under 0378510527. We have been roofing Garland County for over 20 years with 20 trained people on staff.
 
 We do not sell your job to a stranger.
 

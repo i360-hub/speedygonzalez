@@ -10,7 +10,7 @@ import { business, bbb, rating } from '../data/business';
 const faqs = [
   {
     q: 'Is Speedy Gonzalez Roofing licensed in Arkansas?',
-    a: 'Yes. We hold Arkansas roofing license RR0540931024 and Arkansas home improvement license 0378510824. We carry insurance too. Ask to see proof before any work starts and we will show you.',
+    a: 'Yes. We hold Arkansas contractor license 0378510527. We carry insurance too. Ask to see proof before any work starts and we will show you.',
   },
   {
     q: 'Do you have a BBB A+ rating?',
@@ -56,8 +56,8 @@ const faqs = [
       <p>
         We are a licensed, {business.ownership} roofing contractor in Hot Springs, Arkansas. Our
         shop sits at{' '}
-        {business.address.street}. We hold Arkansas roofing license {business.licenses.roofing}{' '}
-        and home improvement license {business.licenses.homeImprovement}.
+        {business.address.street}. We hold Arkansas contractor license{' '}
+        {business.licenses.contractor}.
       </p>
       <p>
         We have been doing this for over 20 years. In that time we have finished more than 500
@@ -118,8 +118,7 @@ const faqs = [
       <p>Please do. Everything we claim is public and you can verify all of it yourself.</p>
       <ul>
         <li>
-          <strong>Arkansas roofing license {business.licenses.roofing}</strong> and home
-          improvement license {business.licenses.homeImprovement}
+          <strong>Arkansas contractor license {business.licenses.contractor}</strong>
         </li>
         <li>
           <strong>BBB A+ Rated</strong> — filed as Speedy Gonzalez Construction, Inc. since May

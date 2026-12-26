@@ -21,7 +21,7 @@ faqs:
   - q: How much does a remodel cost?
     a: It depends on the size of the job, the materials you pick, and what we find behind the walls. A new floor in one room prices out very differently than a full kitchen. We look at the job and give you a written price before we start.
   - q: Are you licensed for remodeling in Arkansas?
-    a: Yes. We hold Arkansas home improvement license 0378510824 and Arkansas roofing license RR0540931024. We carry insurance too. Ask to see proof before any work starts and we will show you.
+    a: Yes. We hold Arkansas contractor license 0378510527. We carry insurance too. Ask to see proof before any work starts and we will show you.
   - q: Is Speedy Gonzalez Construction the same company?
     a: Yes. Speedy Gonzalez Roofing is part of Speedy Gonzalez Construction, Inc. It is the same company and the same shop at 207 Albert Pike Rd in Hot Springs. The same phone number reaches both, 501-359-5550.
 ---
@@ -93,7 +93,7 @@ If we open a wall and find something we could not see, we stop and show you befo
 
 ## Who does the work?
 
-Speedy Gonzalez Roofing is part of Speedy Gonzalez Construction, Inc. It is the same company and the same shop at 207 Albert Pike Rd in Hot Springs. We hold Arkansas home improvement license 0378510824.
+Speedy Gonzalez Roofing is part of Speedy Gonzalez Construction, Inc. It is the same company and the same shop at 207 Albert Pike Rd in Hot Springs. We hold Arkansas contractor license 0378510527.
 
 We have worked on Hot Springs homes for over 20 years.
 

@@ -58,7 +58,7 @@ If you want a full new look, see [siding installation](/services/siding).
 
 ## Who does the repair?
 
-Our own people do. We are a licensed Arkansas contractor, home improvement license number 0378510824, and we have worked around Hot Springs for over 20 years. We answer 24 hours a day and speak English and Spanish.
+Our own people do. We are a licensed Arkansas contractor, license number 0378510527, and we have worked around Hot Springs for over 20 years. We answer 24 hours a day and speak English and Spanish.
 
 ## Where do you repair siding?
 

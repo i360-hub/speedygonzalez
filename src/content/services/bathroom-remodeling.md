@@ -18,7 +18,7 @@ faqs:
   - q: How much does a bathroom remodel cost in Hot Springs?
     a: It depends on what you change. A shower swap costs less than a full remodel with new tile, a vanity, and a new floor. Moving plumbing adds more. Water damage under the old floor adds more too. We look at your bathroom and give you one written price.
   - q: Are you licensed for remodeling work?
-    a: Yes. We hold Arkansas home improvement license 0378510824 and Arkansas roofing license RR0540931024. We carry insurance too. Ask to see proof before any work starts and we will show you.
+    a: Yes. We hold Arkansas contractor license 0378510527. We carry insurance too. Ask to see proof before any work starts and we will show you.
 ---
 
 ## What bathroom remodeling do you do?

@@ -67,7 +67,7 @@ Read more about [hail damage repair](/services/hail-damage-repair), [storm damag
 
 ## Who comes out to inspect my roof?
 
-Our own people come out, not a subcontractor you have never met. We are a licensed Arkansas roofing contractor, license number RR0540931024, and have roofed around Hot Springs for over 20 years. We speak English and Spanish.
+Our own people come out, not a subcontractor you have never met. We are a licensed Arkansas roofing contractor, license number 0378510527, and have roofed around Hot Springs for over 20 years. We speak English and Spanish.
 
 We answer the phone 24 hours a day, seven days a week.
 
